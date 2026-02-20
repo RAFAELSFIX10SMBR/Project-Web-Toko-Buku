@@ -1,0 +1,5 @@
+One Piece;1;10000;10000;gambar.jpg
+One Piece;1;10000;10000;WhatsApp Image 2024-04-25 at 23.24.20_fadc430f.jpg
+My Hero Academia;1;170000;170000;m219477511350152.pdf
+Jujutsu Kaisen;1;130000;130000;Chicken Snack Wrap.png
+One Piece;1;10000;10000;Bleach.jpg

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Review</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+		#header{width: 100%;background-color: red;height: 95px;line-height: 95px;font-size:35px;}
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }        
+	</style>
+</head>
+<body>
+    <div id=header style=font-size:35px;>
+		<div style=margin-left:20px>
+		<img src='https://thumbs.dreamstime.com/b/creative-book-logo-vector-illustration-simple-black-icon-146484339.jpg' style='width: 40px;height: 40px;margin-right: 3px'>		
+		Hon Books
+		<div style='float: right;margin-right: 20px;font-size: 60%'>
+			<a href=index.php>Home</a> | <a href=about.php>About</a> | <a href='form pembelian.php'>Shop</a> | <a href=loginmember.php>Member</a> | <a href=registeruser.php>Registrasi</a> | <a href=login.php>Login</a> | <a href=review.html>Review</a>
+	</div>
+	</div>
+	</div>
+    <h1>Book Review</h1>
+    <div id="review-form">
+        <h2>Leave a Review</h2>
+        <form id="review" action="savereview.php" method="POST" enctype="multipart/form-data">
+            <label for="rating">Rating:</label>
+            <input type="number" id="rating" name="rating" min="1" max="5" required>
+            <label for="comment">Comment:</label>
+            <textarea id="comment" name="comment" rows="4" required></textarea>
+            <label for="picture">Add Picture:</label>
+            <input type="file" id="picture" name="picture" accept="image/*" required>
+            <input type="submit" value="Submit">
+        </form>
+    </div>
+
+    <footer style="margin-top: 300px;background-color:gray;text-align:center" >&copy; Michelle | Rafael</footer>
+</body>
+</html>
